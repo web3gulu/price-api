@@ -1,1 +1,13 @@
 
+{
+  "name": "price-api",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy" },
+  "dependencies": {
+    "hono": "^4",
+    "@x402/hono": "latest",
+    "@x402/core": "latest",
+    "@x402/evm": "latest"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}
