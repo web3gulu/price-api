@@ -4,10 +4,10 @@ import { x402ResourceServer, HTTPFacilitatorClient } from "@x402/core/server";
 import { registerExactEvmScheme } from "@x402/evm/exact/server";
 
 const PAY_TO = "0x7635cdb8b87ae795bdae4e47f8d8c696e2596755";
-// Testnet first (Base Sepolia, fake USDC)
-const NETWORK = "eip155:84532";
+// Base mainnet (real USDC)
+const NETWORK = "eip155:8453";
 
-const facilitator = new HTTPFacilitatorClient({ url: "https://x402.org/facilitator" });
+const facilitator = new HTTPFacilitatorClient({ url: "https://facilitator.payai.network" });
 const server = new x402ResourceServer(facilitator);
 registerExactEvmScheme(server);
 
