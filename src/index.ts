@@ -39,5 +39,7 @@ app.get("/price", async (c) => {
   if (!data[id]?.usd) return c.json({ error: "unknown symbol, use a CoinGecko id like bitcoin" }, 404);
   return c.json({ symbol: id, usd: data[id].usd, ts: Date.now() });
 });
-
+app.onError((err, c) => {
+  return c.json({ error: String(err?.message ?? err) }, 500);
+});
 export default app;
